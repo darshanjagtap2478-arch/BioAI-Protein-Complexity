@@ -1,0 +1,16 @@
+Reference,Comparison,Metric,U_Statistic,P_Value_Raw,P_Value_Bonferroni,Rank_Biserial_r
+Biological_Normal,Biological_LCR_Rich,Length,4959.5,0.9221415247793243,1.0,0.0081
+Biological_Normal,Biological_LCR_Rich,Min_Entropy,10000.0,2.5350067762934527e-34,3.8025101644401787e-33,-1.0
+Biological_Normal,Biological_LCR_Rich,Predicted_GO_Count,5042.5,0.9182450258636843,1.0,-0.0085
+Biological_Normal,Biological_LCR_Rich,Mean_DeepGO_Confidence,4178.0,0.044723691794856815,0.6708553769228522,0.1644
+Biological_Normal,Biological_LCR_Rich,Max_DeepGO_Confidence,4757.0,0.5535012236977634,1.0,0.0486
+Biological_Normal,Biological_Unannotated,Length,5055.5,0.8930953306313734,1.0,-0.0111
+Biological_Normal,Biological_Unannotated,Min_Entropy,8008.0,1.9908377361460958e-13,2.9862566042191437e-12,-0.6016
+Biological_Normal,Biological_Unannotated,Predicted_GO_Count,8255.5,1.7453276577207266e-15,2.61799148658109e-14,-0.6511
+Biological_Normal,Biological_Unannotated,Mean_DeepGO_Confidence,7064.0,4.608481791436353e-07,6.91272268715453e-06,-0.4128
+Biological_Normal,Biological_Unannotated,Max_DeepGO_Confidence,7108.0,2.6125974602134775e-07,3.918896190320216e-06,-0.4216
+Biological_Normal,Synthetic_Homopolymer,Length,5000.0,1.0,1.0,0.0
+Biological_Normal,Synthetic_Homopolymer,Min_Entropy,10000.0,5.580618196817943e-39,8.370927295226915e-38,-1.0
+Biological_Normal,Synthetic_Homopolymer,Predicted_GO_Count,3580.0,0.0005155444427205849,0.007733166640808773,0.284
+Biological_Normal,Synthetic_Homopolymer,Mean_DeepGO_Confidence,10000.0,2.3344683192645858e-34,3.501702478896879e-33,-1.0
+Biological_Normal,Synthetic_Homopolymer,Max_DeepGO_Confidence,10000.0,2.3344683192645858e-34,3.501702478896879e-33,-1.0

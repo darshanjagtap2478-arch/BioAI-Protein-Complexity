@@ -1,0 +1,2121 @@
+{
+  "uuid": "49e8297b-8df1-44bb-8bb8-0862fbc2645c",
+  "version": "1.0.29",
+  "data_format": "fasta",
+  "threshold": 0.3,
+  "predictions": [
+    {
+      "protein_info": "Q9BUB7",
+      "sequence": "MLFLALGSPWAVELPLCGRRTALCAAAALRGPRASVSRASSSSGPSGPVAGWSTGPSGAARLLRRPGRAQIPVYWEGYVRFLNTPSDKSEDGRLIYTGNMARAVFGVKCFSYSTSLIGLTFLPYIFTQNNAISESVPLPIQIIFYGIMGSFTVITPVLLHFITKGYVIRLYHEATTDTYKAITYNAMLAETSTVFHQNDVKIPDAKHVFTTFYAKTKSLLVNPVLFPNREDYIHLMGYDKEEFILYMEETSEEKRHKDDK",
+      "functions": [
+        {
+          "name": "Cellular Component",
+          "functions": [
+            [
+              "GO:0110165",
+              "cellular anatomical structure",
+              0.893892359733581
+            ],
+            [
+              "GO:0016020",
+              "membrane",
+              0.859518543481827
+            ],
+            [
+              "GO:0005622",
+              "intracellular anatomical structure",
+              0.787047500610352
+            ],
+            [
+              "GO:0043226",
+              "organelle",
+              0.765181427001953
+            ],
+            [
+              "GO:0043229",
+              "intracellular organelle",
+              0.765181427001953
+            ],
+            [
+              "GO:0043227",
+              "membrane-bounded organelle",
+              0.751529868245125
+            ],
+            [
+              "GO:0043231",
+              "intracellular membrane-bounded organelle",
+              0.751529868245125
+            ],
+            [
+              "GO:0005737",
+              "cytoplasm",
+              0.744633055329323
+            ],
+            [
+              "GO:0005739",
+              "mitochondrion",
+              0.576858639717102
+            ],
+            [
+              "GO:0031090",
+              "organelle membrane",
+              0.428897411227226
+            ],
+            [
+              "GO:0031967",
+              "organelle envelope",
+              0.404693132638931
+            ],
+            [
+              "GO:0005740",
+              "mitochondrial envelope",
+              0.385998240709305
+            ],
+            [
+              "GO:0019866",
+              "organelle inner membrane",
+              0.385327853560448
+            ],
+            [
+              "GO:0005743",
+              "mitochondrial inner membrane",
+              0.383845258951187
+            ],
+            [
+              "GO:0031966",
+              "mitochondrial membrane",
+              0.383845258951187
+            ],
+            [
+              "GO:0030061",
+              "mitochondrial crista",
+              0.305739705562592
+            ]
+          ]
+        },
+        {
+          "name": "Molecular Function",
+          "functions": [
+            [
+              "GO:0005488",
+              "binding",
+              0.42626415014267
+            ],
+            [
+              "GO:0005515",
+              "protein binding",
+              0.402597489953041
+            ],
+            [
+              "GO:0030674",
+              "protein-macromolecule adaptor activity",
+              0.373681862354279
+            ],
+            [
+              "GO:0044877",
+              "protein-containing complex binding",
+              0.373681862354279
+            ],
+            [
+              "GO:0060090",
+              "molecular adaptor activity",
+              0.373681862354279
+            ],
+            [
+              "GO:0140260",
+              "mitochondrial proton-transporting ATP synthase complex binding",
+              0.373681862354279
+            ]
+          ]
+        },
+        {
+          "name": "Biological Process",
+          "functions": [
+            [
+              "GO:0009987",
+              "cellular process",
+              0.747223804593086
+            ],
+            [
+              "GO:0071840",
+              "cellular component organization or biogenesis",
+              0.555054095387459
+            ],
+            [
+              "GO:0016043",
+              "cellular component organization",
+              0.548689634203911
+            ],
+            [
+              "GO:0044085",
+              "cellular component biogenesis",
+              0.542553985118866
+            ],
+            [
+              "GO:0006996",
+              "organelle organization",
+              0.53951047629118
+            ],
+            [
+              "GO:0022607",
+              "cellular component assembly",
+              0.535899629294872
+            ],
+            [
+              "GO:0043933",
+              "protein-containing complex organization",
+              0.528832993805408
+            ],
+            [
+              "GO:0065003",
+              "protein-containing complex assembly",
+              0.528832993805408
+            ],
+            [
+              "GO:0007005",
+              "mitochondrion organization",
+              0.525210050046444
+            ],
+            [
+              "GO:0033108",
+              "mitochondrial respiratory chain complex assembly",
+              0.519777540564537
+            ],
+            [
+              "GO:0033615",
+              "mitochondrial proton-transporting ATP synthase complex assembly",
+              0.519777540564537
+            ],
+            [
+              "GO:0043461",
+              "proton-transporting ATP synthase complex assembly",
+              0.519777540564537
+            ],
+            [
+              "GO:0070071",
+              "proton-transporting two-sector ATPase complex assembly",
+              0.519777540564537
+            ],
+            [
+              "GO:0010257",
+              "NADH dehydrogenase complex assembly",
+              0.334048937559128
+            ],
+            [
+              "GO:0032981",
+              "mitochondrial respiratory chain complex I assembly",
+              0.334048937559128
+            ],
+            [
+              "GO:0051259",
+              "protein complex oligomerization",
+              0.334048937559128
+            ],
+            [
+              "GO:0051260",
+              "protein homooligomerization",
+              0.334048937559128
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "protein_info": "P54845",
+      "sequence": "MALPPSPLAMEYVNDFDLMKFEVKREPSEGRPGPPTASLGSTPYSSVPPSPTFSEPGMVGATEGTRPGLEELYWLATLQQQLGAGEALGLSPEEAMELLQGQGPVPVDGPHGYYPGSPEETGAQHVQLAERFSDAALVSMSVRELNRQLRGCGRDEALRLKQRRRTLKNRGYAQACRSKRLQQRRGLEAERARLAAQLDALRAEVARLARERDLYKARCDRLTSSGPGSGDPSHLFL",
+      "functions": [
+        {
+          "name": "Cellular Component",
+          "functions": [
+            [
+              "GO:0110165",
+              "cellular anatomical structure",
+              0.726196012496948
+            ],
+            [
+              "GO:0005622",
+              "intracellular anatomical structure",
+              0.707676514387131
+            ],
+            [
+              "GO:0043226",
+              "organelle",
+              0.66275642156601
+            ],
+            [
+              "GO:0043229",
+              "intracellular organelle",
+              0.650880995988846
+            ],
+            [
+              "GO:0016020",
+              "membrane",
+              0.600802699327469
+            ],
+            [
+              "GO:0043227",
+              "membrane-bounded organelle",
+              0.583296109437943
+            ],
+            [
+              "GO:0043231",
+              "intracellular membrane-bounded organelle",
+              0.57559697329998
+            ],
+            [
+              "GO:0005634",
+              "nucleus",
+              0.549984087944031
+            ],
+            [
+              "GO:0043228",
+              "membraneless organelle",
+              0.330425943136215
+            ],
+            [
+              "GO:0043232",
+              "intracellular membraneless organelle",
+              0.329636999964714
+            ],
+            [
+              "GO:0000785",
+              "chromatin",
+              0.308911663889885
+            ],
+            [
+              "GO:0005694",
+              "chromosome",
+              0.308911663889885
+            ]
+          ]
+        },
+        {
+          "name": "Molecular Function",
+          "functions": [
+            [
+              "GO:0005488",
+              "binding",
+              0.666380916237831
+            ],
+            [
+              "GO:0003676",
+              "nucleic acid binding",
+              0.602632863521576
+            ],
+            [
+              "GO:0003677",
+              "DNA binding",
+              0.574644558429718
+            ],
+            [
+              "GO:0043565",
+              "sequence-specific DNA binding",
+              0.559937989711761
+            ],
+            [
+              "GO:0003690",
+              "double-stranded DNA binding",
+              0.535142180919647
+            ],
+            [
+              "GO:1990837",
+              "sequence-specific double-stranded DNA binding",
+              0.535142180919647
+            ],
+            [
+              "GO:0001067",
+              "transcription regulatory region nucleic acid binding",
+              0.465801115036011
+            ],
+            [
+              "GO:0000976",
+              "transcription cis-regulatory region binding",
+              0.463824998140335
+            ],
+            [
+              "GO:0003700",
+              "DNA-binding transcription factor activity",
+              0.463824998140335
+            ],
+            [
+              "GO:0140110",
+              "transcription regulator activity",
+              0.463824998140335
+            ],
+            [
+              "GO:0000977",
+              "RNA polymerase II transcription regulatory region sequence-specific DNA binding",
+              0.310116371512413
+            ],
+            [
+              "GO:0000981",
+              "DNA-binding transcription factor activity, RNA polymerase II-specific",
+              0.308911663889885
+            ]
+          ]
+        },
+        {
+          "name": "Biological Process",
+          "functions": [
+            [
+              "GO:0009987",
+              "cellular process",
+              0.711943347454071
+            ],
+            [
+              "GO:0008152",
+              "metabolic process",
+              0.59859998434782
+            ],
+            [
+              "GO:0050789",
+              "regulation of biological process",
+              0.591033126115799
+            ],
+            [
+              "GO:0065007",
+              "biological regulation",
+              0.591033126115799
+            ],
+            [
+              "GO:0009058",
+              "biosynthetic process",
+              0.583153676986694
+            ],
+            [
+              "GO:0050794",
+              "regulation of cellular process",
+              0.579856206178665
+            ],
+            [
+              "GO:0044238",
+              "primary metabolic process",
+              0.574445254206657
+            ],
+            [
+              "GO:0006139",
+              "nucleobase-containing compound metabolic process",
+              0.564631700515747
+            ],
+            [
+              "GO:0009059",
+              "macromolecule biosynthetic process",
+              0.564631700515747
+            ],
+            [
+              "GO:0016070",
+              "RNA metabolic process",
+              0.564631700515747
+            ],
+            [
+              "GO:0032774",
+              "RNA biosynthetic process",
+              0.564631700515747
+            ],
+            [
+              "GO:0034654",
+              "nucleobase-containing compound biosynthetic process",
+              0.564631700515747
+            ],
+            [
+              "GO:0043170",
+              "macromolecule metabolic process",
+              0.564631700515747
+            ],
+            [
+              "GO:0090304",
+              "nucleic acid metabolic process",
+              0.564631700515747
+            ],
+            [
+              "GO:0141187",
+              "nucleic acid biosynthetic process",
+              0.564631700515747
+            ],
+            [
+              "GO:0010467",
+              "gene expression",
+              0.550770643353462
+            ],
+            [
+              "GO:0006351",
+              "DNA-templated transcription",
+              0.5346680316329
+            ],
+            [
+              "GO:0019219",
+              "regulation of nucleobase-containing compound metabolic process",
+              0.534418376684189
+            ],
+            [
+              "GO:0019222",
+              "regulation of metabolic process",
+              0.534418376684189
+            ],
+            [
+              "GO:0080090",
+              "regulation of primary metabolic process",
+              0.534418376684189
+            ],
+            [
+              "GO:0051252",
+              "regulation of RNA metabolic process",
+              0.532447325289249
+            ],
+            [
+              "GO:0060255",
+              "regulation of macromolecule metabolic process",
+              0.532447325289249
+            ],
+            [
+              "GO:0009889",
+              "regulation of biosynthetic process",
+              0.515854904651642
+            ],
+            [
+              "GO:0010556",
+              "regulation of macromolecule biosynthetic process",
+              0.515854904651642
+            ],
+            [
+              "GO:2001141",
+              "regulation of RNA biosynthetic process",
+              0.514352731108665
+            ],
+            [
+              "GO:0010468",
+              "regulation of gene expression",
+              0.511271013617516
+            ],
+            [
+              "GO:0006355",
+              "regulation of DNA-templated transcription",
+              0.510115149617195
+            ],
+            [
+              "GO:0032501",
+              "multicellular organismal process",
+              0.455487578511238
+            ],
+            [
+              "GO:0006366",
+              "transcription by RNA polymerase II",
+              0.449429162442684
+            ],
+            [
+              "GO:0048518",
+              "positive regulation of biological process",
+              0.435023621618748
+            ],
+            [
+              "GO:0048522",
+              "positive regulation of cellular process",
+              0.42811633348465
+            ],
+            [
+              "GO:0009891",
+              "positive regulation of biosynthetic process",
+              0.414694156646728
+            ],
+            [
+              "GO:0009893",
+              "positive regulation of metabolic process",
+              0.414694156646728
+            ],
+            [
+              "GO:0010557",
+              "positive regulation of macromolecule biosynthetic process",
+              0.412922237515449
+            ],
+            [
+              "GO:0010604",
+              "positive regulation of macromolecule metabolic process",
+              0.412922237515449
+            ],
+            [
+              "GO:0006357",
+              "regulation of transcription by RNA polymerase II",
+              0.412902012765408
+            ],
+            [
+              "GO:0051254",
+              "positive regulation of RNA metabolic process",
+              0.410229913592339
+            ],
+            [
+              "GO:1902680",
+              "positive regulation of RNA biosynthetic process",
+              0.410229913592339
+            ],
+            [
+              "GO:0045893",
+              "positive regulation of DNA-templated transcription",
+              0.40589605897665
+            ],
+            [
+              "GO:0045944",
+              "positive regulation of transcription by RNA polymerase II",
+              0.379140451550484
+            ],
+            [
+              "GO:0032502",
+              "developmental process",
+              0.375273943543434
+            ],
+            [
+              "GO:0048856",
+              "anatomical structure development",
+              0.352248513400555
+            ],
+            [
+              "GO:0048869",
+              "cellular developmental process",
+              0.340969113111496
+            ],
+            [
+              "GO:0030154",
+              "cell differentiation",
+              0.339878486096859
+            ],
+            [
+              "GO:0007275",
+              "multicellular organism development",
+              0.319593708515167
+            ],
+            [
+              "GO:0160108",
+              "animal gross anatomical part developmental process",
+              0.305496715605259
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "protein_info": "O14818",
+      "sequence": "MSYDRAITVFSPDGHLFQVEYAQEAVKKGSTAVGVRGRDIVVLGVEKKSVAKLQDERTVRKICALDDNVCMAFAGLTADARIVINRARVECQSHRLTVEDPVTVEYITRYIASLKQRYTQSNGRRPFGISALIVGFDFDGTPRLYQTDPSGTYHAWKANAIGRGAKSVREFLEKNYTDEAIETDDLTIKLVIKALLEVVQSGGKNIELAVMRRDQSLKILNPEEIEKYVAEIEKEKEENEKKKQKKAS",
+      "functions": [
+        {
+          "name": "Cellular Component",
+          "functions": [
+            [
+              "GO:0110165",
+              "cellular anatomical structure",
+              0.823996268510818
+            ],
+            [
+              "GO:0005622",
+              "intracellular anatomical structure",
+              0.777329941987991
+            ],
+            [
+              "GO:0005737",
+              "cytoplasm",
+              0.68602701663971
+            ],
+            [
+              "GO:0043226",
+              "organelle",
+              0.660246136188507
+            ],
+            [
+              "GO:0043229",
+              "intracellular organelle",
+              0.660246136188507
+            ],
+            [
+              "GO:0016020",
+              "membrane",
+              0.641071412563324
+            ],
+            [
+              "GO:0043227",
+              "membrane-bounded organelle",
+              0.608924977183342
+            ],
+            [
+              "GO:0043231",
+              "intracellular membrane-bounded organelle",
+              0.607998957037926
+            ],
+            [
+              "GO:0032991",
+              "protein-containing complex",
+              0.470260935425758
+            ],
+            [
+              "GO:0005634",
+              "nucleus",
+              0.42669808447361
+            ],
+            [
+              "GO:1902494",
+              "catalytic complex",
+              0.420442811846733
+            ],
+            [
+              "GO:0140535",
+              "intracellular protein-containing complex",
+              0.408455862998962
+            ],
+            [
+              "GO:0000502",
+              "proteasome complex",
+              0.3948104596138
+            ],
+            [
+              "GO:1905368",
+              "peptidase complex",
+              0.3948104596138
+            ],
+            [
+              "GO:1905369",
+              "endopeptidase complex",
+              0.3948104596138
+            ],
+            [
+              "GO:0005829",
+              "cytosol",
+              0.388288052082062
+            ],
+            [
+              "GO:0005839",
+              "proteasome core complex",
+              0.343364639282227
+            ]
+          ]
+        },
+        {
+          "name": "Molecular Function",
+          "functions": []
+        },
+        {
+          "name": "Biological Process",
+          "functions": [
+            [
+              "GO:0009987",
+              "cellular process",
+              0.500725459158421
+            ],
+            [
+              "GO:0008152",
+              "metabolic process",
+              0.429646959006786
+            ],
+            [
+              "GO:0044238",
+              "primary metabolic process",
+              0.407162266373634
+            ],
+            [
+              "GO:0043170",
+              "macromolecule metabolic process",
+              0.364854657649994
+            ],
+            [
+              "GO:0009056",
+              "catabolic process",
+              0.347043946385384
+            ],
+            [
+              "GO:0019538",
+              "protein metabolic process",
+              0.341181549727917
+            ],
+            [
+              "GO:0009057",
+              "macromolecule catabolic process",
+              0.334738862812519
+            ],
+            [
+              "GO:0030163",
+              "protein catabolic process",
+              0.330408844947815
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "protein_info": "P54368",
+      "sequence": "MVKSSLQRILNSHCFAREKEGDKPSATIHASRTMPLLSLHSRGGSSSESSRVSLHCCSNPGPGPRWCSDAPHPPLKIPGGRGNSQRDHNLSANLFYSDDRLNVTEELTSNDKTRILNVQSRLTDAKRINWRTVLSGGSLYIEIPGGALPEGSKDSFAVLLEFAEEQLRADHVFICFHKNREDRAALLRTFSFLGFEIVRPGHPLVPKRPDACFMAYTFERESSGEEEE",
+      "functions": [
+        {
+          "name": "Cellular Component",
+          "functions": [
+            [
+              "GO:0110165",
+              "cellular anatomical structure",
+              0.865874752998352
+            ],
+            [
+              "GO:0005622",
+              "intracellular anatomical structure",
+              0.84522971868515
+            ],
+            [
+              "GO:0005737",
+              "cytoplasm",
+              0.599082024097443
+            ],
+            [
+              "GO:0043226",
+              "organelle",
+              0.44144044816494
+            ],
+            [
+              "GO:0016020",
+              "membrane",
+              0.426984592080116
+            ],
+            [
+              "GO:0043227",
+              "membrane-bounded organelle",
+              0.426984592080116
+            ],
+            [
+              "GO:0043229",
+              "intracellular organelle",
+              0.423102101683617
+            ],
+            [
+              "GO:0043231",
+              "intracellular membrane-bounded organelle",
+              0.377992045879364
+            ],
+            [
+              "GO:0005829",
+              "cytosol",
+              0.322323685884476
+            ],
+            [
+              "GO:0005634",
+              "nucleus",
+              0.303030408024788
+            ]
+          ]
+        },
+        {
+          "name": "Molecular Function",
+          "functions": [
+            [
+              "GO:0005488",
+              "binding",
+              0.727477732896805
+            ],
+            [
+              "GO:0005515",
+              "protein binding",
+              0.691392609477043
+            ],
+            [
+              "GO:0003824",
+              "catalytic activity",
+              0.687187374830246
+            ],
+            [
+              "GO:0098772",
+              "molecular function regulator activity",
+              0.6213552993536
+            ],
+            [
+              "GO:0030234",
+              "enzyme regulator activity",
+              0.617865850329399
+            ],
+            [
+              "GO:0140678",
+              "molecular function inhibitor activity",
+              0.608418361544609
+            ],
+            [
+              "GO:0004857",
+              "enzyme inhibitor activity",
+              0.607431215047836
+            ],
+            [
+              "GO:0016829",
+              "lyase activity",
+              0.607334761023521
+            ],
+            [
+              "GO:0004586",
+              "ornithine decarboxylase activity",
+              0.603357489109039
+            ],
+            [
+              "GO:0008073",
+              "ornithine decarboxylase inhibitor activity",
+              0.603357489109039
+            ],
+            [
+              "GO:0016830",
+              "carbon-carbon lyase activity",
+              0.603357489109039
+            ],
+            [
+              "GO:0016831",
+              "carboxy-lyase activity",
+              0.603357489109039
+            ],
+            [
+              "GO:0042979",
+              "ornithine decarboxylase regulator activity",
+              0.603357489109039
+            ]
+          ]
+        },
+        {
+          "name": "Biological Process",
+          "functions": [
+            [
+              "GO:0009987",
+              "cellular process",
+              0.768459030389786
+            ],
+            [
+              "GO:0008152",
+              "metabolic process",
+              0.650604710578918
+            ],
+            [
+              "GO:0050789",
+              "regulation of biological process",
+              0.582867046892643
+            ],
+            [
+              "GO:0065007",
+              "biological regulation",
+              0.582867046892643
+            ],
+            [
+              "GO:0050794",
+              "regulation of cellular process",
+              0.573024057745934
+            ],
+            [
+              "GO:0044238",
+              "primary metabolic process",
+              0.566720877885818
+            ],
+            [
+              "GO:0043170",
+              "macromolecule metabolic process",
+              0.532807481586933
+            ],
+            [
+              "GO:0048518",
+              "positive regulation of biological process",
+              0.502820535600185
+            ],
+            [
+              "GO:0048522",
+              "positive regulation of cellular process",
+              0.501286531686783
+            ],
+            [
+              "GO:0019222",
+              "regulation of metabolic process",
+              0.496884153187275
+            ],
+            [
+              "GO:0060255",
+              "regulation of macromolecule metabolic process",
+              0.496884153187275
+            ],
+            [
+              "GO:0080090",
+              "regulation of primary metabolic process",
+              0.491377547979355
+            ],
+            [
+              "GO:0009056",
+              "catabolic process",
+              0.486014112234116
+            ],
+            [
+              "GO:0009893",
+              "positive regulation of metabolic process",
+              0.482458238303661
+            ],
+            [
+              "GO:0019538",
+              "protein metabolic process",
+              0.480601421892643
+            ],
+            [
+              "GO:0010604",
+              "positive regulation of macromolecule metabolic process",
+              0.478902291059494
+            ],
+            [
+              "GO:0009057",
+              "macromolecule catabolic process",
+              0.472956255674362
+            ],
+            [
+              "GO:0051246",
+              "regulation of protein metabolic process",
+              0.467612932324409
+            ],
+            [
+              "GO:0030163",
+              "protein catabolic process",
+              0.465769068002701
+            ],
+            [
+              "GO:0051247",
+              "positive regulation of protein metabolic process",
+              0.462481595575809
+            ],
+            [
+              "GO:0009894",
+              "regulation of catabolic process",
+              0.461026904881001
+            ],
+            [
+              "GO:0009896",
+              "positive regulation of catabolic process",
+              0.452436749339104
+            ],
+            [
+              "GO:0042176",
+              "regulation of protein catabolic process",
+              0.452436749339104
+            ],
+            [
+              "GO:0045732",
+              "positive regulation of protein catabolic process",
+              0.452436749339104
+            ],
+            [
+              "GO:0006576",
+              "biogenic amine metabolic process",
+              0.393899213075638
+            ],
+            [
+              "GO:0006595",
+              "polyamine metabolic process",
+              0.393899213075638
+            ],
+            [
+              "GO:0009308",
+              "amine metabolic process",
+              0.393899213075638
+            ],
+            [
+              "GO:0048519",
+              "negative regulation of biological process",
+              0.388603582978249
+            ],
+            [
+              "GO:0048523",
+              "negative regulation of cellular process",
+              0.383654100894928
+            ],
+            [
+              "GO:0051179",
+              "localization",
+              0.33921621888876
+            ],
+            [
+              "GO:0051234",
+              "establishment of localization",
+              0.332680301368237
+            ],
+            [
+              "GO:0006810",
+              "transport",
+              0.329175087213516
+            ],
+            [
+              "GO:0032879",
+              "regulation of localization",
+              0.32520339012146
+            ],
+            [
+              "GO:0051049",
+              "regulation of transport",
+              0.324921963214874
+            ],
+            [
+              "GO:0055085",
+              "transmembrane transport",
+              0.322191112935543
+            ],
+            [
+              "GO:0015846",
+              "polyamine transport",
+              0.317215005755424
+            ],
+            [
+              "GO:0034762",
+              "regulation of transmembrane transport",
+              0.317215005755424
+            ],
+            [
+              "GO:0034763",
+              "negative regulation of transmembrane transport",
+              0.317215005755424
+            ],
+            [
+              "GO:0051051",
+              "negative regulation of transport",
+              0.317215005755424
+            ],
+            [
+              "GO:0071705",
+              "nitrogen compound transport",
+              0.317215005755424
+            ],
+            [
+              "GO:1902047",
+              "polyamine transmembrane transport",
+              0.317215005755424
+            ],
+            [
+              "GO:1902267",
+              "regulation of polyamine transmembrane transport",
+              0.317215005755424
+            ],
+            [
+              "GO:1902268",
+              "negative regulation of polyamine transmembrane transport",
+              0.317215005755424
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "protein_info": "P61247",
+      "sequence": "MAVGKNKRLTKGGKKGAKKKVVDPFSKKDWYDVKAPAMFNIRNIGKTLVTRTQGTKIASDGLKGRVFEVSLADLQNDEVAFRKFKLITEDVQGKNCLTNFHGMDLTRDKMCSMVKKWQTMIEAHVDVKTTDGYLLRLFCVGFTKKRNNQIRKTSYAQHQQVRQIRKKMMEIMTREVQTNDLKEVVNKLIPDSIGKDIEKACQSIYPLHDVFVRKVKMLKKPKFELGKLMELHGEGSSSGKATGDETGAKVERADGYEPPVQESV",
+      "functions": [
+        {
+          "name": "Cellular Component",
+          "functions": [
+            [
+              "GO:0110165",
+              "cellular anatomical structure",
+              0.860024609565735
+            ],
+            [
+              "GO:0005622",
+              "intracellular anatomical structure",
+              0.737047276496887
+            ],
+            [
+              "GO:0005737",
+              "cytoplasm",
+              0.637784464359283
+            ],
+            [
+              "GO:0043226",
+              "organelle",
+              0.577123355865478
+            ],
+            [
+              "GO:0043229",
+              "intracellular organelle",
+              0.577123355865478
+            ],
+            [
+              "GO:0043228",
+              "membraneless organelle",
+              0.40787687420845
+            ],
+            [
+              "GO:0043232",
+              "intracellular membraneless organelle",
+              0.40787687420845
+            ],
+            [
+              "GO:0016020",
+              "membrane",
+              0.402209960222244
+            ],
+            [
+              "GO:0043227",
+              "membrane-bounded organelle",
+              0.402209960222244
+            ],
+            [
+              "GO:0043231",
+              "intracellular membrane-bounded organelle",
+              0.402209960222244
+            ],
+            [
+              "GO:0005829",
+              "cytosol",
+              0.374203748106957
+            ],
+            [
+              "GO:0032991",
+              "protein-containing complex",
+              0.37138857126236
+            ],
+            [
+              "GO:1990904",
+              "ribonucleoprotein complex",
+              0.336216873526573
+            ],
+            [
+              "GO:0005634",
+              "nucleus",
+              0.312380769252777
+            ]
+          ]
+        },
+        {
+          "name": "Molecular Function",
+          "functions": []
+        },
+        {
+          "name": "Biological Process",
+          "functions": [
+            [
+              "GO:0009987",
+              "cellular process",
+              0.389929766058922
+            ],
+            [
+              "GO:0008152",
+              "metabolic process",
+              0.319335124194622
+            ],
+            [
+              "GO:0044238",
+              "primary metabolic process",
+              0.302032110393047
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "protein_info": "Q9BW66",
+      "sequence": "MEAKTLGTVTPRKPVLSVSARKIKDNAADWHNLILKWETLNDAGFTTANNIANLKISLLNKDKIELDSSSPASKENEEKVCLEYNEELEKLCEELQATLDGLTKIQVKMEKLSSTTKGICELENYHYGEESKRPPLFHTWPTTHFYEVSHKLLEMYRKELLLKRTVAKELAHTGDPDLTLSYLSMWLHQPYVESDSRLHLESMLLETGHRAL",
+      "functions": [
+        {
+          "name": "Cellular Component",
+          "functions": [
+            [
+              "GO:0005622",
+              "intracellular anatomical structure",
+              0.879892988204956
+            ],
+            [
+              "GO:0110165",
+              "cellular anatomical structure",
+              0.879892988204956
+            ],
+            [
+              "GO:0016020",
+              "membrane",
+              0.804374529123306
+            ],
+            [
+              "GO:0043226",
+              "organelle",
+              0.804374529123306
+            ],
+            [
+              "GO:0043227",
+              "membrane-bounded organelle",
+              0.804374529123306
+            ],
+            [
+              "GO:0043229",
+              "intracellular organelle",
+              0.804220000505447
+            ],
+            [
+              "GO:0043231",
+              "intracellular membrane-bounded organelle",
+              0.782952629327774
+            ],
+            [
+              "GO:0005634",
+              "nucleus",
+              0.682950212955475
+            ],
+            [
+              "GO:0032991",
+              "protein-containing complex",
+              0.622529893517494
+            ],
+            [
+              "GO:1902494",
+              "catalytic complex",
+              0.580872065424919
+            ],
+            [
+              "GO:1904949",
+              "ATPase complex",
+              0.54
+            ]
+          ]
+        },
+        {
+          "name": "Molecular Function",
+          "functions": [
+            [
+              "GO:0005488",
+              "binding",
+              0.729591147899628
+            ],
+            [
+              "GO:0044877",
+              "protein-containing complex binding",
+              0.66431902050972
+            ],
+            [
+              "GO:0043021",
+              "ribonucleoprotein complex binding",
+              0.66
+            ],
+            [
+              "GO:1990275",
+              "preribosome binding",
+              0.66
+            ]
+          ]
+        },
+        {
+          "name": "Biological Process",
+          "functions": [
+            [
+              "GO:0009987",
+              "cellular process",
+              0.832598620057106
+            ],
+            [
+              "GO:0008152",
+              "metabolic process",
+              0.746766761541367
+            ],
+            [
+              "GO:0044238",
+              "primary metabolic process",
+              0.711849602758884
+            ],
+            [
+              "GO:0050789",
+              "regulation of biological process",
+              0.694128004312515
+            ],
+            [
+              "GO:0065007",
+              "biological regulation",
+              0.694128004312515
+            ],
+            [
+              "GO:0009058",
+              "biosynthetic process",
+              0.688568637669086
+            ],
+            [
+              "GO:0050794",
+              "regulation of cellular process",
+              0.68434593886137
+            ],
+            [
+              "GO:0043170",
+              "macromolecule metabolic process",
+              0.682863059043884
+            ],
+            [
+              "GO:0071840",
+              "cellular component organization or biogenesis",
+              0.667491934895515
+            ],
+            [
+              "GO:0009059",
+              "macromolecule biosynthetic process",
+              0.656010054349899
+            ],
+            [
+              "GO:0006139",
+              "nucleobase-containing compound metabolic process",
+              0.646252768933773
+            ],
+            [
+              "GO:0034654",
+              "nucleobase-containing compound biosynthetic process",
+              0.646252768933773
+            ],
+            [
+              "GO:0090304",
+              "nucleic acid metabolic process",
+              0.646252768933773
+            ],
+            [
+              "GO:0141187",
+              "nucleic acid biosynthetic process",
+              0.646252768933773
+            ],
+            [
+              "GO:0044085",
+              "cellular component biogenesis",
+              0.635216599106789
+            ],
+            [
+              "GO:0006259",
+              "DNA metabolic process",
+              0.612654927074909
+            ],
+            [
+              "GO:0071897",
+              "DNA biosynthetic process",
+              0.60150276273489
+            ],
+            [
+              "GO:0044087",
+              "regulation of cellular component biogenesis",
+              0.600480916202068
+            ],
+            [
+              "GO:0006260",
+              "DNA replication",
+              0.599033837914467
+            ],
+            [
+              "GO:0022613",
+              "ribonucleoprotein complex biogenesis",
+              0.596539082229137
+            ],
+            [
+              "GO:0042254",
+              "ribosome biogenesis",
+              0.59
+            ],
+            [
+              "GO:0042273",
+              "ribosomal large subunit biogenesis",
+              0.59
+            ],
+            [
+              "GO:0090069",
+              "regulation of ribosome biogenesis",
+              0.59
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "protein_info": "P09429",
+      "sequence": "MGKGDPKKPRGKMSSYAFFVQTCREEHKKKHPDASVNFSEFSKKCSERWKTMSAKEKGKFEDMAKADKARYEREMKTYIPPKGETKKKFKDPNAPKRPPSAFFLFCSEYRPKIKGEHPGLSIGDVAKKLGEMWNNTAADDKQPYEKKAAKLKEKYEKDIAAYRAKGKPDAAKKGVVKAEKSKKKKEEEEDEEDEEDEEEEEDEEDEDEEEDDDDE",
+      "functions": [
+        {
+          "name": "Cellular Component",
+          "functions": [
+            [
+              "GO:0110165",
+              "cellular anatomical structure",
+              0.804939472675323
+            ],
+            [
+              "GO:0005622",
+              "intracellular anatomical structure",
+              0.804383021593094
+            ],
+            [
+              "GO:0043226",
+              "organelle",
+              0.763101178407669
+            ],
+            [
+              "GO:0043229",
+              "intracellular organelle",
+              0.763101178407669
+            ],
+            [
+              "GO:0005634",
+              "nucleus",
+              0.68240246295929
+            ],
+            [
+              "GO:0016020",
+              "membrane",
+              0.68240246295929
+            ],
+            [
+              "GO:0043227",
+              "membrane-bounded organelle",
+              0.68240246295929
+            ],
+            [
+              "GO:0043231",
+              "intracellular membrane-bounded organelle",
+              0.68240246295929
+            ],
+            [
+              "GO:0043228",
+              "membraneless organelle",
+              0.588149058818817
+            ],
+            [
+              "GO:0043232",
+              "intracellular membraneless organelle",
+              0.588149058818817
+            ],
+            [
+              "GO:0005737",
+              "cytoplasm",
+              0.440498128533363
+            ],
+            [
+              "GO:0005694",
+              "chromosome",
+              0.419060186743736
+            ],
+            [
+              "GO:0031974",
+              "membrane-enclosed lumen",
+              0.37459599763155
+            ],
+            [
+              "GO:0043233",
+              "organelle lumen",
+              0.37459599763155
+            ],
+            [
+              "GO:0070013",
+              "intracellular organelle lumen",
+              0.374333907663822
+            ],
+            [
+              "GO:0031981",
+              "nuclear lumen",
+              0.346824496090412
+            ]
+          ]
+        },
+        {
+          "name": "Molecular Function",
+          "functions": [
+            [
+              "GO:0005488",
+              "binding",
+              0.801272916793823
+            ],
+            [
+              "GO:0003676",
+              "nucleic acid binding",
+              0.751584197282791
+            ],
+            [
+              "GO:0003677",
+              "DNA binding",
+              0.65442822933197
+            ],
+            [
+              "GO:0003690",
+              "double-stranded DNA binding",
+              0.443959944844246
+            ],
+            [
+              "GO:0008301",
+              "DNA binding, bending",
+              0.421861646175385
+            ],
+            [
+              "GO:0005515",
+              "protein binding",
+              0.360869793891907
+            ],
+            [
+              "GO:0003723",
+              "RNA binding",
+              0.308935412168503
+            ]
+          ]
+        },
+        {
+          "name": "Biological Process",
+          "functions": [
+            [
+              "GO:0009987",
+              "cellular process",
+              0.737227548360825
+            ],
+            [
+              "GO:0071840",
+              "cellular component organization or biogenesis",
+              0.545901515483856
+            ],
+            [
+              "GO:0008152",
+              "metabolic process",
+              0.538268260657787
+            ],
+            [
+              "GO:0043170",
+              "macromolecule metabolic process",
+              0.538268260657787
+            ],
+            [
+              "GO:0006139",
+              "nucleobase-containing compound metabolic process",
+              0.534047211408615
+            ],
+            [
+              "GO:0044238",
+              "primary metabolic process",
+              0.534047211408615
+            ],
+            [
+              "GO:0090304",
+              "nucleic acid metabolic process",
+              0.534047211408615
+            ],
+            [
+              "GO:0016043",
+              "cellular component organization",
+              0.529234424829483
+            ],
+            [
+              "GO:0050789",
+              "regulation of biological process",
+              0.427444367408752
+            ],
+            [
+              "GO:0065007",
+              "biological regulation",
+              0.427444367408752
+            ],
+            [
+              "GO:0050794",
+              "regulation of cellular process",
+              0.426333114802837
+            ],
+            [
+              "GO:0009058",
+              "biosynthetic process",
+              0.418565641641617
+            ],
+            [
+              "GO:0009059",
+              "macromolecule biosynthetic process",
+              0.418565641641617
+            ],
+            [
+              "GO:0010467",
+              "gene expression",
+              0.418565641641617
+            ],
+            [
+              "GO:0032502",
+              "developmental process",
+              0.415065749585628
+            ],
+            [
+              "GO:0048856",
+              "anatomical structure development",
+              0.395395570397377
+            ],
+            [
+              "GO:0032501",
+              "multicellular organismal process",
+              0.391920695900917
+            ],
+            [
+              "GO:0007275",
+              "multicellular organism development",
+              0.386631490290165
+            ],
+            [
+              "GO:0034654",
+              "nucleobase-containing compound biosynthetic process",
+              0.381270138919353
+            ],
+            [
+              "GO:0141187",
+              "nucleic acid biosynthetic process",
+              0.381270138919353
+            ],
+            [
+              "GO:0050896",
+              "response to stimulus",
+              0.3632991579175
+            ],
+            [
+              "GO:0006259",
+              "DNA metabolic process",
+              0.360407874286175
+            ],
+            [
+              "GO:0016070",
+              "RNA metabolic process",
+              0.357490349113941
+            ],
+            [
+              "GO:0006996",
+              "organelle organization",
+              0.355414350032806
+            ],
+            [
+              "GO:0032774",
+              "RNA biosynthetic process",
+              0.342857946157455
+            ],
+            [
+              "GO:0019222",
+              "regulation of metabolic process",
+              0.334867485165596
+            ],
+            [
+              "GO:0060255",
+              "regulation of macromolecule metabolic process",
+              0.334867485165596
+            ],
+            [
+              "GO:0006950",
+              "response to stress",
+              0.333061745762825
+            ],
+            [
+              "GO:0009889",
+              "regulation of biosynthetic process",
+              0.331859264671802
+            ],
+            [
+              "GO:0010556",
+              "regulation of macromolecule biosynthetic process",
+              0.331859264671802
+            ],
+            [
+              "GO:0010468",
+              "regulation of gene expression",
+              0.331176714003086
+            ],
+            [
+              "GO:0048518",
+              "positive regulation of biological process",
+              0.328735297322273
+            ],
+            [
+              "GO:0051716",
+              "cellular response to stimulus",
+              0.326642757952213
+            ],
+            [
+              "GO:0048522",
+              "positive regulation of cellular process",
+              0.326542801856995
+            ],
+            [
+              "GO:0002376",
+              "immune system process",
+              0.315533541440964
+            ],
+            [
+              "GO:0160108",
+              "animal gross anatomical part developmental process",
+              0.31343186289072
+            ],
+            [
+              "GO:0044085",
+              "cellular component biogenesis",
+              0.310584059357643
+            ],
+            [
+              "GO:0019219",
+              "regulation of nucleobase-containing compound metabolic process",
+              0.306565272510052
+            ],
+            [
+              "GO:0080090",
+              "regulation of primary metabolic process",
+              0.306565272510052
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "protein_info": "P24855",
+      "sequence": "MRGMKLLGALLALAALLQGAVSLKIAAFNIQTFGETKMSNATLVSYIVQILSRYDIALVQEVRDSHLTAVGKLLDNLNQDAPDTYHYVVSEPLGRNSYKERYLFVYRPDQVSAVDSYYYDDGCEPCGNDTFNREPAIVRFFSRFTEVREFAIVPLHAAPGDAVAEIDALYDVYLDVQEKWGLEDVMLMGDFNAGCSYVRPSQWSSIRLWTSPTFQWLIPDSADTTATPTHCAYDRIVVAGMLLRGAVVPDSALPFNFQAAYGLSDQLAQAISDHYPVEVMLK",
+      "functions": [
+        {
+          "name": "Cellular Component",
+          "functions": [
+            [
+              "GO:0110165",
+              "cellular anatomical structure",
+              0.529053354859352
+            ],
+            [
+              "GO:0016020",
+              "membrane",
+              0.322537618279457
+            ]
+          ]
+        },
+        {
+          "name": "Molecular Function",
+          "functions": [
+            [
+              "GO:0003824",
+              "catalytic activity",
+              0.854169094562531
+            ],
+            [
+              "GO:0140640",
+              "catalytic activity, acting on a nucleic acid",
+              0.66447929084301
+            ],
+            [
+              "GO:0004518",
+              "nuclease activity",
+              0.66
+            ],
+            [
+              "GO:0004536",
+              "DNA nuclease activity",
+              0.66
+            ],
+            [
+              "GO:0140097",
+              "catalytic activity, acting on DNA",
+              0.66
+            ],
+            [
+              "GO:0016787",
+              "hydrolase activity",
+              0.527911439538002
+            ],
+            [
+              "GO:0004519",
+              "endonuclease activity",
+              0.527617868185043
+            ],
+            [
+              "GO:0004520",
+              "DNA endonuclease activity",
+              0.495136467218399
+            ],
+            [
+              "GO:0016788",
+              "hydrolase activity, acting on ester bonds",
+              0.477886505723
+            ],
+            [
+              "GO:0004530",
+              "deoxyribonuclease I activity",
+              0.462382131814957
+            ],
+            [
+              "GO:0016888",
+              "DNA endonuclease activity, producing 5'-phosphomonoesters",
+              0.462382131814957
+            ]
+          ]
+        },
+        {
+          "name": "Biological Process",
+          "functions": [
+            [
+              "GO:0009987",
+              "cellular process",
+              0.391698480248451
+            ],
+            [
+              "GO:0008152",
+              "metabolic process",
+              0.321028154194355
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "protein_info": "P56962",
+      "sequence": "MSEDEEKVKLRRLEPAIQKFIKIVIPTDLERLRKHQINIEKYQRCRIWDKLHEEHINAGRTVQQLRSNIREIEKLCLKVRKDDLVLLKRMIDPVKEEASAATAEFLQLHLESVEELKKQFNDEETLLQPPLTRSMTVGGAFHTTEAEASSQSLTQIYALPEIPQDQNAAESWETLEADLIELSQLVTDFSLLVNSQQEKIDSIADHVNSAAVNVEEGTKNLGKAAKYKLAALPVAGALIGGMVGGPIGLLAGFKVAGIAAALGGGVLGFTGGKLIQRKKQKMMEKLTSSCPDLPSQTDKKCS",
+      "functions": [
+        {
+          "name": "Cellular Component",
+          "functions": [
+            [
+              "GO:0110165",
+              "cellular anatomical structure",
+              0.938265926837921
+            ],
+            [
+              "GO:0005622",
+              "intracellular anatomical structure",
+              0.863532245159149
+            ],
+            [
+              "GO:0016020",
+              "membrane",
+              0.854260348081589
+            ],
+            [
+              "GO:0043226",
+              "organelle",
+              0.82380868434906
+            ],
+            [
+              "GO:0043229",
+              "intracellular organelle",
+              0.813360345363617
+            ],
+            [
+              "GO:0043227",
+              "membrane-bounded organelle",
+              0.788326023817062
+            ],
+            [
+              "GO:0043231",
+              "intracellular membrane-bounded organelle",
+              0.770175354480743
+            ],
+            [
+              "GO:0005737",
+              "cytoplasm",
+              0.756856034994125
+            ],
+            [
+              "GO:0005773",
+              "vacuole",
+              0.579404552578926
+            ],
+            [
+              "GO:0071944",
+              "cell periphery",
+              0.516343055963516
+            ],
+            [
+              "GO:0005886",
+              "plasma membrane",
+              0.496864334344864
+            ],
+            [
+              "GO:0012505",
+              "endomembrane system",
+              0.408399023413658
+            ],
+            [
+              "GO:0031090",
+              "organelle membrane",
+              0.399247084259987
+            ],
+            [
+              "GO:0098588",
+              "bounding membrane of organelle",
+              0.379167302250862
+            ],
+            [
+              "GO:0005783",
+              "endoplasmic reticulum",
+              0.359205765128136
+            ],
+            [
+              "GO:0031984",
+              "organelle subcompartment",
+              0.335836603045464
+            ],
+            [
+              "GO:0098827",
+              "endoplasmic reticulum subcompartment",
+              0.331541812419891
+            ],
+            [
+              "GO:0042175",
+              "nuclear outer membrane-endoplasmic reticulum membrane network",
+              0.330655246973038
+            ],
+            [
+              "GO:0005789",
+              "endoplasmic reticulum membrane",
+              0.330007246732712
+            ],
+            [
+              "GO:0005776",
+              "autophagosome",
+              0.326436660289764
+            ],
+            [
+              "GO:0005793",
+              "endoplasmic reticulum-Golgi intermediate compartment",
+              0.3224065554142
+            ],
+            [
+              "GO:0033116",
+              "endoplasmic reticulum-Golgi intermediate compartment membrane",
+              0.3224065554142
+            ]
+          ]
+        },
+        {
+          "name": "Molecular Function",
+          "functions": [
+            [
+              "GO:0005488",
+              "binding",
+              0.536474661827087
+            ],
+            [
+              "GO:0005515",
+              "protein binding",
+              0.481689829826355
+            ],
+            [
+              "GO:0000149",
+              "SNARE binding",
+              0.409966131448746
+            ],
+            [
+              "GO:0019899",
+              "enzyme binding",
+              0.405792164802551
+            ]
+          ]
+        },
+        {
+          "name": "Biological Process",
+          "functions": [
+            [
+              "GO:0009987",
+              "cellular process",
+              0.474561398625374
+            ],
+            [
+              "GO:0071840",
+              "cellular component organization or biogenesis",
+              0.335720536410809
+            ],
+            [
+              "GO:0016043",
+              "cellular component organization",
+              0.319376514852047
+            ],
+            [
+              "GO:0008152",
+              "metabolic process",
+              0.300044532418251
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "protein_info": "Q8TDC0",
+      "sequence": "MIPKEQKGPVMAAMGDLTEPVPTLDLGKKLSVPQDLMMEELSLRNNRGSLLFQKRQRRVQKFTFELAASQRAMLAGSARRKVTGTAESGTVANANGPEGPNYRSELHIFPASPGASLGGPEGAHPAAAPAGCVPSPSALAPGYAEPLKGVPPEKFNHTAISKGYRCPWQEFVSYRDYQSDGRSHTPSPNDYRNFNKTPVPFGGPLVGGTFPRPGTPFIPEPLSGLELLRLRPSFNRVAQGWVRNLPESEEL",
+      "functions": [
+        {
+          "name": "Cellular Component",
+          "functions": [
+            [
+              "GO:0110165",
+              "cellular anatomical structure",
+              0.808053057193756
+            ],
+            [
+              "GO:0005622",
+              "intracellular anatomical structure",
+              0.755362691879272
+            ],
+            [
+              "GO:0043226",
+              "organelle",
+              0.712874313592911
+            ],
+            [
+              "GO:0043229",
+              "intracellular organelle",
+              0.705110374689102
+            ],
+            [
+              "GO:0005737",
+              "cytoplasm",
+              0.61862356543541
+            ],
+            [
+              "GO:0043228",
+              "membraneless organelle",
+              0.548471944928169
+            ],
+            [
+              "GO:0043232",
+              "intracellular membraneless organelle",
+              0.548471944928169
+            ],
+            [
+              "GO:0099080",
+              "supramolecular complex",
+              0.461594386100769
+            ],
+            [
+              "GO:0030016",
+              "myofibril",
+              0.449602131843567
+            ],
+            [
+              "GO:0030017",
+              "sarcomere",
+              0.449602131843567
+            ],
+            [
+              "GO:0043292",
+              "contractile muscle fiber",
+              0.449602131843567
+            ],
+            [
+              "GO:0099081",
+              "supramolecular polymer",
+              0.449602131843567
+            ],
+            [
+              "GO:0099512",
+              "supramolecular fiber",
+              0.449602131843567
+            ],
+            [
+              "GO:0030018",
+              "Z disc",
+              0.359681686162949
+            ],
+            [
+              "GO:0031674",
+              "I band",
+              0.359681686162949
+            ]
+          ]
+        },
+        {
+          "name": "Molecular Function",
+          "functions": [
+            [
+              "GO:0005488",
+              "binding",
+              0.418008570671082
+            ],
+            [
+              "GO:0005515",
+              "protein binding",
+              0.366782303452492
+            ]
+          ]
+        },
+        {
+          "name": "Biological Process",
+          "functions": [
+            [
+              "GO:0009987",
+              "cellular process",
+              0.387445465028286
+            ],
+            [
+              "GO:0008152",
+              "metabolic process",
+              0.310951769053936
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
